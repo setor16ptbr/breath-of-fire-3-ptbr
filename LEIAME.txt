@@ -1,0 +1,374 @@
+================================================================================
+
+     ####  #####  #####   ###   ####        #     ###
+    #      #        #    #   #  #   #      ##    #
+     ###   ###      #    #   #  ####        #    ####
+        #  #        #    #   #  #  #        #    #   #
+    ####   #####    #     ###   #   #      ###    ###
+
+                          S E T O R   1 6
+                 traduções de jogos para o português
+
+================================================================================
+
+                       BREATH OF FIRE III: DESPERTAR
+                    tradução para o português do Brasil
+                              versão 1.0
+                         30 de novembro de 2026
+
+================================================================================
+ ÍNDICE
+================================================================================
+
+  1. O jogo
+  2. Sobre esta tradução
+  3. O que você precisa
+  4. Como aplicar o patch
+  5. Notas de tradução (para puristas)
+  6. Problemas conhecidos e limitações
+  7. Detalhes técnicos
+  8. Uso de inteligência artificial
+  9. Créditos e agradecimentos
+ 10. Histórico de versões
+ 11. Aviso legal
+
+================================================================================
+ 1. O JOGO
+================================================================================
+
+  Título .......... Breath of Fire III (japonês: SLPS-00990)
+  Plataforma ...... Sony PlayStation
+  Desenvolvedora .. Capcom
+  Publicadora ..... Capcom
+  Lançamento ...... 1997 (Japão), 1998 (EUA)
+  Gênero .......... RPG de turnos
+  Versão base ..... EUA, SLUS-00422
+
+  Ryu é um garoto-dragão que acorda preso num cristal, no fundo de uma mina,
+  depois de ser libertado por mineiros que não sabiam o que tinham achado.
+  Sozinho num mundo que já não se lembra do seu povo, ele cresce, faz amigos
+  pelo caminho e parte atrás da resposta para a pergunta que move a
+  história: de onde vêm os dragões, e por que o mundo teme tanto o que eles
+  podem fazer.
+
+================================================================================
+ 2. SOBRE ESTA TRADUÇÃO
+================================================================================
+
+  Todo o texto do jogo foi traduzido:
+
+    - diálogos de todas as áreas, cidades, cenas e eventos;
+    - menus, equipamentos, itens, habilidades, magias e monstros (nomes e
+      descrições) e todas as mensagens de batalha;
+    - rótulos que ficam dentro do código do jogo: comandos de batalha, opções,
+      acampamento, lojas, Vila das Fadas, cassino, pesca, teclado da tela
+      de nome;
+    - os textos que são imagem: tela-título, "APERTE START", FIM DE JOGO, a
+      ficha de status (NV, PV, PH, NOME), TEMPO, balões do mapa-múndi, quadro
+      de comandos do mapa e as frases das magias.
+
+  A fonte do jogo não tinha acentos. Ela foi ampliada com á ã é õ ê ç ó ú í â
+  ô à e as maiúsculas acentuadas (Á É Í Ó Ú Â Ê Ô Ã Õ Ç À), e o jogo foi
+  alterado para usá-las.
+
+  O diferencial desta tradução é o roteiro ter sido conferido inteiro contra
+  o original japonês (SLPS-00990). A localização americana tem erros, cortes
+  e trechos inventados; onde o japonês dizia outra coisa, seguimos o
+  japonês (seção 5.2).
+
+  A base do texto é a tradução parcial de Vantrox (2019), que ficou
+  abandonada. Ela foi revisada fala a fala contra o inglês e contra o
+  japonês, completada e adaptada ao novo glossário. Ver seção 9.
+
+  O resto da tradução foi feito com ajuda de IA e revisado por uma pessoa; a
+  seção 8 explica quem fez o quê.
+
+================================================================================
+ 3. O QUE VOCÊ PRECISA
+================================================================================
+
+  Uma imagem do disco americano, em .bin/.cue com DUAS faixas, que é como
+  os dumps no formato Redump vêm:
+
+    Breath of Fire III (USA) (v1.1)  [SLUS-00422]
+    Faixa 1 (dados): "Breath of Fire III (v1.1) (Track 1).bin"
+                     442.938.048 bytes (MODE2/2352)
+      CRC32 : 4D5B0D4B
+      MD5   : 9dd9a7c934b8b59d0ce76b0f25d18176
+      SHA-1 : 5745d9dde965ed0ec673ba071deb762355fa3e1a
+    Faixa 2 (áudio): "Breath of Fire III (v1.1) (Track 2).bin"
+                     37.396.800 bytes
+
+  O patch é aplicado só na FAIXA 1. A faixa 2 (a trilha de áudio) não muda e
+  você NÃO precisa juntar os dois .bin.
+
+  Confira o seu arquivo antes de aplicar (por exemplo, no site
+  https://www.romhacking.net/hash/ ou com qualquer programa de checksum). Se
+  o CRC32 da faixa 1 for outro, o patch não vai funcionar: arrume um dump
+  certo.
+
+  As versões japonesa e europeia NÃO servem. Se o seu disco veio em um .bin
+  só, ou em .chd, .iso ou .pbp, converta para .bin/.cue de duas faixas antes
+  (por exemplo, com o chdman: "chdman extractcd").
+
+================================================================================
+ 4. COMO APLICAR O PATCH
+================================================================================
+
+  O pacote traz o mesmo patch em dois formatos. Use um só.
+
+  a) xdelta (recomendado)
+     Arquivo: Breath of Fire III - Despertar (USA) [PT-BR v1.0] (Setor 16).xdelta
+
+     - No navegador: Rom Patcher JS (https://www.marcrobledo.com/RomPatcher.js/)
+       Escolha a "(Track 1).bin" original em "ROM file", o .xdelta em
+       "Patch file" e clique em "Apply patch".
+     - No Windows: Delta Patcher. Original em "Original file", o .xdelta em
+       "XDelta patch", clique em "Apply patch".
+     - Na linha de comando:
+         xdelta3 -d -s "Breath of Fire III (v1.1) (Track 1).bin" \
+           "Breath of Fire III - Despertar (USA) [PT-BR v1.0] (Setor 16).xdelta" \
+           "Breath of Fire III PT-BR (Track 1).bin"
+
+  b) PPF 3.0 (formato clássico do PlayStation)
+     Arquivo: Breath of Fire III - Despertar (USA) [PT-BR v1.0] (Setor 16).ppf
+
+     - Rom Patcher JS (como acima) ou PPF-O-Matic 3.
+     - Atenção: o PPF grava em cima do arquivo. Faça uma cópia da faixa 1
+       antes.
+
+  Depois de aplicar:
+
+    A faixa 1 traduzida deve ter:
+      CRC32 : (preencher depois do release)
+      SHA-1 : (preencher depois do release)
+
+    O .cue precisa apontar para a faixa 1 traduzida e continuar apontando para
+    a faixa 2 original. Se você mudou o nome de algum arquivo, abra o .cue num
+    editor de texto e troque os nomes nas linhas FILE:
+
+      FILE "Breath of Fire III PT-BR (Track 1).bin" BINARY
+        TRACK 01 MODE2/2352
+          INDEX 01 00:00:00
+      FILE "Breath of Fire III (v1.1) (Track 2).bin" BINARY
+        TRACK 02 AUDIO
+          INDEX 00 00:00:00
+          INDEX 01 00:02:00
+
+    Abra o .cue no emulador. A tela-título deve mostrar "APERTE START" e, na
+    linha de baixo, o crédito da tradução.
+
+  Para o Miyoo Mini Plus (e outros aparelhos que pedem um arquivo só), converta
+  o .cue para CHD depois de aplicar o patch:
+
+      chdman createcd -i "Breath of Fire III PT-BR.cue" -o "Breath of Fire III PT-BR.chd"
+
+  Saves do cartão de memória da versão americana funcionam na tradução. Evite
+  carregar save states (estados salvos do emulador) feitos na versão em inglês:
+  prefira continuar a partir de um save do cartão.
+
+================================================================================
+ 5. NOTAS DE TRADUÇÃO (PARA PURISTAS)
+================================================================================
+
+  5.1 Regras gerais
+
+    - Seguimos o japonês sempre que ele diverge do inglês de modo que muda o
+      sentido. Adaptar só quando a piada ou a referência não existiria em
+      português. Tudo o que foi adaptado está registrado, com as opções que
+      consideramos, e as decisões foram tomadas por uma pessoa.
+    - Nomes de personagens e de dragões ficam como no original (Ryu, Nina,
+      Rei, Teepo, Momo, Garr, Peco...). Nomes de lugares são traduzidos
+      (Cidade do Pecado, Monte Glaus, Bosque dos Cedros, Mar Exterior, Estrada
+      Ogre; "Vila X" e "Castelo X").
+    - PV (pontos de vida), PH (pontos de habilidade) e NV (nível) no lugar de
+      HP, AP e LV.
+    - Nomes de itens, armas, armaduras, habilidades e monstros foram todos
+      traduzidos (649 nomes). Há um limite de 12 letras para itens e
+      equipamentos e de 8 para monstros, então alguns ficaram compostos curtos
+      (Gosmolho, Gosmago, Caçalma, Raio Mag...).
+
+  5.2 Onde seguimos o japonês (exemplos)
+
+    O roteiro inteiro, os menus, as descrições e os nomes foram comparados
+    com o disco japonês, o que levou a dezenas de correções em relação ao
+    inglês. Algumas delas:
+
+    - Bilhete do deserto: o inglês manda ir para o oeste no bilhete e para o
+      leste na fala do Horis. No japonês os dois dizem leste, e é o que está
+      aqui.
+    - Deserto da Morte: o inglês fala em perder PV máximo "para sempre". No
+      japonês o PV máximo só diminui até o grupo descansar, e o jogo se
+      comporta assim. A tradução diz "até você descansar".
+    - Alavanca Leste (AREA112): o inglês dava a direção errada (Norte UP);
+      corrigido pelo japonês.
+    - McNeil é o dono das terras (地主), não o prefeito: ajustado nas 46 falas
+      em que isso muda o sentido. O prefeito de Parch continua sendo
+      prefeito.
+    - O robô da AREA140 se chama Totó: no japonês é ポチ (Pochy), nome de
+      cachorro muito usado lá, por isso adaptamos.
+    - Descrições que a versão americana copiou da vizinha (um nome de
+      equipamento escrito ao contrário, a explosão, a roleta e outras) foram
+      refeitas pelo texto japonês, e a descrição de uma arma que gasta a vida
+      de quem a usa voltou a dizer isso.
+    - O gene Gross, que o inglês deixa sem sentido claro, é o gene Vigor.
+      Também por causa do japonês, o Escudo Pano virou Escudo Couro, e a Lula
+      Marte virou Polvo Marte.
+    - "Descompensação" era um erro do americano para "dispensation"; no
+      japonês a fala é comum e virou "abrir uma exceção".
+
+  5.3 Adaptações (original -> tradução)
+
+    Golfinho "australiano" -> gaúcho: "Bah, tchê!", "para quem não fala
+        gauchês".
+    Bordão do Rei "Doesn't this beat all" -> "Essa é boa, hein?" em todo o
+        jogo.
+    "Geronimo!!" -> "Aiiiii, lá vou eu!!"; "Well excuuuse me" -> "Ai, perdão
+        por existir!"
+    Treino do Beyd: "Vai, Beyd, vai! Eu vou treinar!" (um aceno ao Rocky) e
+        "um franzino que apanha na praia" (propaganda de halterofilismo
+        antiga).
+    Dragões e genes: Fogo, Gelo, Trovão, Sombra, Brilho, Força, Defensor,
+        Arcano, Milagre, Vigor, Espinho, Inverso, Mutante, Transe, Fracasso,
+        Fusão, Infinito. Formas de dragão: Kaiser, Trígono, Filhote, Mirmidão,
+        Pigmeu, Behemoth, Incêndio, Mamute, Guerreiro.
+    Formações: Normal, Ataque, Defesa, Cadeia, Magia, Refúgio.
+    Brood -> a Ninhada; Guildmaster -> Chefe da Guilda; Porter's Guild ->
+        Guilda dos Carregadores; Techno Age -> Era Tecnológica.
+    Tar Man (monstro e NPC "Tallman" no inglês) -> Piche.
+    Sotaques: alguns personagens falam com marca regional ou arcaica, de
+        forma legível, para ter voz própria (o Mestre da Pesca, os pescadores
+        de Parch, o caminhoneiro, entre outros).
+
+  5.4 Interface
+
+    - Comandos de batalha: Atq, Hab, Usa, Exa, Def, Acu, Fug (cabem em 7
+      letras). Os popups Errou!, Máx! e Raça!.
+    - Vila das Fadas: Caça / Limpe / Obra.
+    - Mapa-múndi: Entrar / Guia / Acamp., e os nomes dos lugares nos balões.
+    - Teclado da tela de nome: Avan / Volt / Sair / Fim.
+    - Medidor do barco: MOTOR / FERVENDO.
+
+================================================================================
+ 6. PROBLEMAS CONHECIDOS E LIMITAÇÕES
+================================================================================
+
+  - Alguns rótulos curtos de imagem foram mantidos em inglês: INN (Vila das
+    Fadas), CLEAR e EXP. O "Fin" estilizado do final também ficou como no
+    original (no japonês é igual).
+  - Os bancos de diálogo têm espaço fixo no disco, contado byte a byte;
+    por isso algumas frases são mais enxutas que as do inglês.
+  - A fonte é de largura fixa, com acentos: algumas maiúsculas acentuadas
+    ficam apertadas em rótulos pequenos.
+  - Vários rótulos de interface foram conferidos em jogo, mas o jogo todo
+    ainda não foi zerado com a tradução. (Ver seção 8.)
+
+  Testado no DuckStation e no Miyoo Mini Plus (com a imagem em CHD). Não
+  foi testado em console real nem em outros emuladores. Se você testar,
+  conte como foi.
+
+  Achou um erro, um texto cortado ou um travamento? Mande:
+    - onde estava e o que fez antes;
+    - se puder, um print e um save do cartão de memória ou do emulador.
+
+================================================================================
+ 7. DETALHES TÉCNICOS
+================================================================================
+
+  Para quem gosta de saber como foi feito:
+
+  - Base: a descompilação "bof3-decompilation" de Breath of Fire III (USA) e
+    a ferramenta "bof3-text", que documentam o formato dos arquivos, o motor
+    de texto e os bancos de falas. O corpus de 46 mil falas foi extraído do
+    disco e conferido ida e volta (244 bancos idênticos).
+  - Os bancos de texto foram reempacotados com ponteiros recalculados, sem
+    nenhum estouro de espaço.
+  - Fonte: monoespaçada de 8 px, ampliada com 24 letras acentuadas em células
+    livres da textura.
+  - Gráficos regravados no formato do jogo, com o texto desenhado no traço
+    original (tela-título, menus, ficha de status, mapa). Nenhum pixel do jogo
+    é distribuído: o patch só guarda a diferença.
+  - Imagem montada com mkpsxiso, com as LBAs originais. O patch altera só a
+    faixa 1 (dados); a faixa 2 (áudio) é idêntica à original.
+  - Uma reconstrução sem nenhuma mudança sai idêntica byte a byte às duas
+    faixas do original.
+
+================================================================================
+ 8. USO DE INTELIGÊNCIA ARTIFICIAL
+================================================================================
+
+  Esta tradução foi feita com ajuda de modelos de IA, sob direção e revisão
+  humana. Para ser transparente com quem joga e com a cena, a divisão de
+  trabalho foi esta:
+
+  Claude 
+    - Ferramentas e engenharia reversa: extração e reinserção do texto,
+      reempacotamento dos bancos, fonte com acentos, gráficos e patches.
+    - Tradução e revisão do texto em lotes, partindo da tradução de Vantrox,
+      com o inglês e o japonês do disco lado a lado e o glossário do projeto
+      como regra.
+    - Propostas de adaptação, sempre com opções e o original ao lado, para
+      decisão humana.
+
+  Gemini
+    - Segunda opinião: revisão de parte dos lotes de texto, apontando erros,
+      inconsistências e trechos estranhos. Cada apontamento foi conferido
+      antes de ser aplicado.
+
+  Revisão humana (Setor 16)
+    - Todas as decisões de adaptação e o glossário; revisão final dos lotes;
+      testes no emulador, com os problemas achados levados de volta para
+      correção.
+    - A revisão em jogo NÃO é total: o jogo ainda não foi zerado com a
+      tradução, e parte dos rótulos de imagem foi conferida só na VRAM ou por
+      captura de tela. É por isso que relatos de erro são tão bem-vindos
+      (seção 6).
+
+================================================================================
+ 9. CRÉDITOS E AGRADECIMENTOS
+================================================================================
+
+  SETOR 16
+
+    Setor 16 ..... direção do projeto, revisão, decisões de adaptação,
+                   glossário e testes
+
+  TRADUÇÃO BASE
+
+    Vantrox ...... tradução parcial de 2019, que serviu de base para o texto
+                   desta versão. Sem o trabalho dele, esta tradução não
+                   existiria. Seguimos de onde ele parou. Valeu, Vantrox! <3
+
+  AGRADECIMENTOS
+
+    Equipe do projeto bof3-decompilation ... descompilação e a ferramenta
+                                             bof3-text (formatos, motor de
+                                             texto)
+    Lameguy64 ............................. mkpsxiso / dumpsxiso
+    Stenzek e colaboradores ............... DuckStation
+    Capcom ................................ pelo jogo
+
+================================================================================
+ 10. HISTÓRICO DE VERSÕES
+================================================================================
+
+  v1.0 (30/11/2026)
+    - Primeira versão pública. Tradução completa; roteiro conferido com o
+      original japonês.
+
+================================================================================
+ 11. AVISO LEGAL
+================================================================================
+
+  Esta é uma tradução de fã, sem fins lucrativos e sem relação com a Capcom.
+  Breath of Fire é marca da Capcom; todos os direitos do jogo pertencem a ela.
+
+  Este pacote contém só o patch: nenhum arquivo do jogo. Não pedimos nem
+  distribuímos imagens do jogo. Use o patch com um disco que você tenha.
+
+  O patch é livre para distribuição, desde que inalterado e com este
+  LEIAME. Não venda.
+
+================================================================================
+                              Setor 16 · 2026
+================================================================================
