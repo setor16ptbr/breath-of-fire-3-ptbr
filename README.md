@@ -37,7 +37,7 @@ faixa 1, e não é preciso juntar os .bin:
 | | CRC32 | SHA-1 |
 |---|---|---|
 | Original (`(Track 1).bin`, 442.938.048 bytes) | `4D5B0D4B` | `5745d9dde965ed0ec673ba071deb762355fa3e1a` |
-| Traduzida v1.0 | `DE9DC059` | `026facf9f8f9264d98e6d3b73c4ff8b8b3d5a1ca` |
+| Traduzida v1.0 | `36F9865F` | `6d25c45caec31f693267d33a718d3393e0075a91` |
 
 Aplique o `.xdelta` na faixa 1 com o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)
 (no navegador), o Delta Patcher ou o `xdelta3`. Também há um `.ppf` para

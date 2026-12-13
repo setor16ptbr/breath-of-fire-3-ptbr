@@ -14,7 +14,7 @@
                        BREATH OF FIRE III: DESPERTAR
                     tradução para o português do Brasil
                               versão 1.0
-                         30 de novembro de 2026
+                         13 de dezembro de 2026
 
 ================================================================================
  ÍNDICE
@@ -140,8 +140,8 @@
   Depois de aplicar:
 
     A faixa 1 traduzida deve ter:
-      CRC32 : (preencher depois do release)
-      SHA-1 : (preencher depois do release)
+      CRC32 : 36F9865F
+      SHA-1 : 6d25c45caec31f693267d33a718d3393e0075a91
 
     O .cue precisa apontar para a faixa 1 traduzida e continuar apontando para
     a faixa 2 original. Se você mudou o nome de algum arquivo, abra o .cue num
@@ -263,9 +263,9 @@
   - Vários rótulos de interface foram conferidos em jogo, mas o jogo todo
     ainda não foi zerado com a tradução. (Ver seção 8.)
 
-  Testado no DuckStation e no Miyoo Mini Plus (com a imagem em CHD). Não
-  foi testado em console real nem em outros emuladores. Se você testar,
-  conte como foi.
+  Testado no DuckStation, no Miyoo Mini Plus (com a imagem em CHD) e num
+  PlayStation 3 com webMAN. Não foi testado num PlayStation 1 original nem
+  em outros emuladores. Se você testar, conte como foi.
 
   Achou um erro, um texto cortado ou um travamento? Mande:
     - onde estava e o que fez antes;
@@ -283,8 +283,8 @@
     disco e conferido ida e volta (244 bancos idênticos).
   - Os bancos de texto foram reempacotados com ponteiros recalculados, sem
     nenhum estouro de espaço.
-  - Fonte: monoespaçada de 8 px, ampliada com 24 letras acentuadas em células
-    livres da textura.
+  - Fontes: as duas do jogo (a do diálogo e a pequena dos menus) foram
+    ampliadas com 24 letras acentuadas em células livres da textura.
   - Gráficos regravados no formato do jogo, com o texto desenhado no traço
     original (tela-título, menus, ficha de status, mapa). Nenhum pixel do jogo
     é distribuído: o patch só guarda a diferença.
@@ -352,7 +352,7 @@
  10. HISTÓRICO DE VERSÕES
 ================================================================================
 
-  v1.0 (30/11/2026)
+  v1.0 (13/12/2026)
     - Primeira versão pública. Tradução completa; roteiro conferido com o
       original japonês.
 
